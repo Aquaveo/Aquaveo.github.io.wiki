@@ -5,3 +5,4 @@ This wiki will go over standards and procedures to be followed when developing i
 
 - [[Branch Practices|Branch-Practices]]
 - [[Uploading Packages|Aquapi-and-Conan-Uploads]]
+- [[Library Flaking|Library-Flake-Standards]]
